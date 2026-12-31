@@ -12,6 +12,14 @@ I build **warehouse management systems** end to end: the .NET backend that talks
 - 🎓 Writing course material: *Zero to Senior* for Flutter + .NET
 - 🎮 Dev by day, gamer by night
 
+### 🎓 Featured project · Zero to Senior .NET
+
+I built a Thai-language learning platform with **9 courses and 474 lessons**. Learners can start with C#, build a Web API, and work up to a warehouse management system with Blazor and SQL Server.
+
+<a href="https://github.com/Warayuth014/Warayuth014/tree/main/zero-to-senior-dotnet"><img src="zero-to-senior-dotnet/preview.webp" width="100%" alt="Zero to Senior .NET landing page in light and dark modes, with a floating 3D laptop, C# and database icons"></a>
+
+**[Explore the desktop and mobile views →](https://github.com/Warayuth014/Warayuth014/tree/main/zero-to-senior-dotnet)** · [ดูหน้าคอร์สและบทเรียน](https://github.com/Warayuth014/Warayuth014/tree/main/zero-to-senior-dotnet)
+
 ### 🛠️ Tech stack
 
 <p>
